@@ -14,6 +14,7 @@ zeroRTOS is a Real Time Operating System kernel, with key features :
 ## Documentation
 
 - [Architecture](docs/arch.md)
+- [Working of zeroRTOS kernel](docs/misc.md)
 
 
 ---
